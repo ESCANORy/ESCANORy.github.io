@@ -1,0 +1,1 @@
+{"algorithm":"ECDSA_P256_SHA256","keyId":"xpmanga-update-2026-02","schemaVersion":1,"signature":"MEUCIDrmYXVASCWf5t6wUpErqtFMhX2rSmwGOMy9SAuu8QyCAiEAiIwtooRUiCqABEt7t0zB3280LQS5271GiSak4LR1M50="}
