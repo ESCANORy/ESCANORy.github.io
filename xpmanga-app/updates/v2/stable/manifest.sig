@@ -1,1 +1,1 @@
-{"algorithm":"ECDSA_P256_SHA256","keyId":"xpmanga-update-2026-02","schemaVersion":1,"signature":"MEMCIANTjAR9siLEh1hvBrK1s12jdGCtO6xmUgnqUhZ1yRTDAh8hvv7NitJooGcCUyVl4oFfU+J9kXKEr9HhiJv/KhOV"}
+{"algorithm":"ECDSA_P256_SHA256","keyId":"xpmanga-update-2026-02","schemaVersion":1,"signature":"MEQCIFD4mvKiqQ0HW/RJcK243xFSDe+ahc2Eg8Sf8Z0/azinAiBDXjdI8BCtSyLhU/NomgR+eAv7ebyZVhUw2Ie6qi+jnQ=="}
